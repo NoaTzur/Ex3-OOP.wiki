@@ -1,0 +1,1 @@
+This class represents an implementation of a graph
