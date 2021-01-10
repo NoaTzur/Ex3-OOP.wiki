@@ -1,0 +1,2 @@
+# AlgoGraph class
+
