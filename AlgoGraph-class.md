@@ -24,8 +24,7 @@ This class contains functions of algorithms that can be executable on DiGraph:
       When arriving to the dest node its Tag will be the summary of the shortest distance
       from src to dest thanks to the priority queue that poll the nodes that holds the smallest 
       Tag(distance).
-      For more information about Dijkstra's algorithm, [click here] 
-      (https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) 
+      For more information about Dijkstra's algorithm, [click here](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) 
      
 * ``` connected_component(id1: int) -> list ``` - Finds the Strongly Connected Component(SCC) that 
       node id1 is a part of.
