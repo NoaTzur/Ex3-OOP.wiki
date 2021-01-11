@@ -2,7 +2,7 @@
 
 Creating grpahs with:
 * 10 nodes 80 edges
-* 10^4 nodes 8^4 edges
+* 10^4 nodes 8*10^4 edges
 * 10^6 nodes 10^6 edges
 
 
@@ -19,7 +19,7 @@ you can click on the right mouse button and "Run".
 
 ***ran on i5 intel Core***
 
-### Testing yourself:
+### Testing by yourself:
 
 in order to run the tests we have written you can run the following classes:
 (click on the right mouse button and "Run")
