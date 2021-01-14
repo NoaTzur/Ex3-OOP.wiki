@@ -25,8 +25,8 @@ in order to run the tests we have written you can run the following classes:
 (click on the right mouse button and "Run")
 
 1. Test_DiGraph - for testing the creation of graphs and more
-2.test_netWorkX - for testing the networkX library (including creations of graph and algorithms)
-3.test_AlgoClass - for testing the algorithms on DiGraphs.
+2. test_netWorkX - for testing the networkX library (including creations of graph and algorithms)
+3. test_AlgoClass - for testing the algorithms on DiGraphs.
 
 
 you can find this graph plot here - [matplotlib](https://matplotlib.org/3.1.0/gallery/lines_bars_and_markers/barchart.html#sphx-glr-gallery-lines-bars-and-markers-barchart-py)
