@@ -60,5 +60,12 @@ This class contains functions of algorithms that can be executable on DiGraph:
       after finishing with iterating through the current component of main node, increasing the counter 
       by one - for the next 'family' to be id with new mark.
 
-* ``` plot_graph ``` -  Plots the graph.
+* ``` plot_graph ``` -   
+      in this function we drowe graph by matplotlib.
+      we are iterate all the node in the graph , and then iterate again on all the node's neighbors
+      we keep two variable-
+      1 is dis - that calculated the distance between the main node and the neighbor node - with the help 
+      of this variable we got the specific location for the arrows.
+      2 is ans - that holds the average of the smallest dist and longest dist ,we used it for keeping 
+      proportions of the arrow.
  
